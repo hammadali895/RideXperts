@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Secure payment methods available at RideXperts">
+    <title>Payment Methods | RideXperts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root{--green:#12382e;--green-light:#1d5243;--gold:#c69a5b;--gold-light:#d6b077;--ink:#17352e;--muted:#61716c;--line:#dce7e2;--page:#f5f8f6}
+        *{box-sizing:border-box}
+        body{margin:0;min-height:100vh;background:var(--page);color:var(--ink);font-family:Poppins,"Segoe UI",Arial,sans-serif;line-height:1.7}
+        .site-header{background:var(--green);border-bottom:3px solid var(--gold);padding:14px 5%}
+        .header-inner{max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+        .brand{display:inline-flex;align-items:center;gap:11px;color:#fff;font-size:23px;font-weight:700;text-decoration:none}
+        .brand img{width:48px;height:48px;border-radius:50%;object-fit:contain;padding:3px;background:#fff}
+        .home-link{color:#fff;font-size:14px;font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 16px;transition:.2s ease}
+        .home-link:hover{background:var(--gold);color:var(--green);border-color:var(--gold)}
+        .page-hero{background:linear-gradient(135deg,var(--green),var(--green-light));color:#fff;padding:clamp(48px,8vw,82px) 20px;text-align:center}
+        .eyebrow{display:inline-block;margin-bottom:10px;color:var(--gold-light);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+        .page-hero h1{margin:0 0 10px;font-size:clamp(32px,5vw,52px);line-height:1.15}
+        .page-hero p{margin:0;color:rgba(255,255,255,.82);font-size:17px}
+        .content{width:min(1080px,calc(100% - 32px));margin:-30px auto 56px}
+        .payment-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+        .payment-card{padding:28px 22px;background:#fff;border:1px solid var(--line);border-radius:16px;text-align:center;box-shadow:0 12px 30px rgba(18,56,46,.07);transition:.25s ease}
+        .payment-card:hover{transform:translateY(-5px);border-color:rgba(198,154,91,.7);box-shadow:0 18px 38px rgba(18,56,46,.12)}
+        .payment-icon{display:grid;place-items:center;width:62px;height:62px;margin:0 auto 15px;border-radius:16px;background:#f5ead9;font-size:31px}
+        .paypal{color:#0070ba}.visa{color:#1a1f71}.mastercard{color:#eb001b}.wise{color:#00a88f}.payoneer{color:#ff5f00}.bank{color:#25714e}
+        .payment-card h2{margin:0 0 7px;color:var(--green);font-size:21px}
+        .payment-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+        .security-box{margin-top:22px;padding:32px 24px;background:#fff;border:1px solid var(--line);border-radius:16px;text-align:center;box-shadow:0 12px 30px rgba(18,56,46,.07)}
+        .security-icon{color:var(--gold);font-size:37px;margin-bottom:10px}.security-box h2{margin:0 0 8px;color:var(--green);font-size:25px}.security-box p{max-width:740px;margin:0 auto;color:var(--muted);font-size:15px}
+        .trust-points{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 24px;margin:20px auto 0;color:var(--green);font-size:13px;font-weight:700}.trust-points span{display:inline-flex;align-items:center;gap:7px}.trust-points i{color:var(--gold)}
+        .back-btn{display:inline-flex;align-items:center;justify-content:center;margin-top:26px;padding:12px 22px;background:var(--green);color:#fff;border-radius:8px;font-weight:700;text-decoration:none;transition:.2s ease}.back-btn:hover{background:var(--green-light);transform:translateY(-1px)}
+        .site-footer{padding:22px 20px 28px;color:var(--muted);font-size:13px;text-align:center}
+        @media(max-width:560px){.site-header{padding:11px 16px}.brand{font-size:19px}.brand img{width:42px;height:42px}.home-link{padding:7px 11px;font-size:12px}.content{width:calc(100% - 24px);margin-top:-20px}.payment-grid{grid-template-columns:1fr}.security-box{padding:27px 18px}.trust-points{display:grid;gap:9px}}
+    </style>
+</head>
+<body>
+    <header class="site-header"><div class="header-inner">
+        <a class="brand" href="index_1.html" aria-label="RideXperts home"><img src="ridexperts-logo.jpg" alt="RideXperts logo"><span>RideXperts</span></a>
+        <a class="home-link" href="index_1.html">Back to Home</a>
+    </div></header>
+    <section class="page-hero"><span class="eyebrow">Simple &amp; secure checkout</span><h1>Payment Methods</h1><p>Fast, trusted and globally accepted payment options for customers worldwide.</p></section>
+    <main class="content">
+        <section class="payment-grid" aria-label="Available payment methods">
+            <article class="payment-card"><div class="payment-icon paypal"><i class="fa-brands fa-paypal" aria-hidden="true"></i></div><h2>PayPal</h2><p>Fast and secure international payments with buyer protection.</p></article>
+            <article class="payment-card"><div class="payment-icon visa"><i class="fa-brands fa-cc-visa" aria-hidden="true"></i></div><h2>Visa Card</h2><p>Visa debit and credit card payments accepted worldwide.</p></article>
+            <article class="payment-card"><div class="payment-icon mastercard"><i class="fa-brands fa-cc-mastercard" aria-hidden="true"></i></div><h2>MasterCard</h2><p>Trusted and secure card payments for global customers.</p></article>
+            <article class="payment-card"><div class="payment-icon wise"><i class="fa-solid fa-money-bill-transfer" aria-hidden="true"></i></div><h2>Wise Transfer</h2><p>Low-cost international transfers with competitive exchange rates.</p></article>
+            <article class="payment-card"><div class="payment-icon payoneer"><i class="fa-solid fa-wallet" aria-hidden="true"></i></div><h2>Payoneer</h2><p>Professional payment transfers for freelancers and businesses.</p></article>
+            <article class="payment-card"><div class="payment-icon bank"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div><h2>Bank Transfer</h2><p>Direct payment through our official bank account with secure transactions.</p></article>
+        </section>
+        <section class="security-box">
+            <div class="security-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+            <h2>100% Secure Payments</h2>
+            <p>All transactions are protected using modern encryption and security standards. Your financial information remains private and protected throughout the payment process.</p>
+            <div class="trust-points"><span><i class="fa-solid fa-lock"></i> Secure checkout</span><span><i class="fa-solid fa-globe"></i> Worldwide payments</span><span><i class="fa-solid fa-headset"></i> Customer support</span></div>
+            <a href="index_1.html" class="back-btn">← Back to Home</a>
+        </section>
+    </main>
+    <footer class="site-footer">© 2026 RideXperts. All rights reserved.</footer>
+</body>
+</html>
